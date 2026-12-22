@@ -8,4 +8,12 @@
 
 > Rating: Needs Improvement. You water me only before guests arrive, move me for photos, and still call me 'that plant.' The neighbor wiped my leaves once; she is promoted, you are on leave.
 
-Run `python3 main.py` with permission to create and write to `/output`. The script writes the one line above (188 characters) to `/output/entry.txt`.
+## How to run
+
+Run `python3 main.py` from the project directory. The script writes the 188-character review to `/output/entry.txt` and prints the review and its character count.
+It needs permission to create `/output` if missing and write the file there.
+
+The submission gate accepts a single line of 1–200 characters. The script also checks that the review is still exactly 188 characters long.
+
+The rating header puts the plant in charge, and the petty details make its case: you water it for company, pose it for photos, and never learn its name.
+One leaf wipe earns the neighbor a promotion and puts you on leave, giving the plant the last word in office jargon.
